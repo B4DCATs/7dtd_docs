@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+    <!-- Упростить рецепт стального топора (уменьшить требования) -->
+    <set xpath="/recipes/recipe[@name='meleeToolFireaxeSteel']/ingredient[@name='resourceForgedSteel']/@count">5</set>
+    
+    <!-- Добавить рецепт для нового предмета -->
+    <append xpath="/recipes">
+        <recipe name="customSuperAxe" count="1" craft_area="workbench" craft_time="60">
+            <ingredient name="meleeToolFireaxeSteel" count="1"/>
+            <ingredient name="resourceForgedSteel" count="20"/>
+            <ingredient name="resourceMechanicalParts" count="10"/>
+        </recipe>
+    </append>
+</configs>
+

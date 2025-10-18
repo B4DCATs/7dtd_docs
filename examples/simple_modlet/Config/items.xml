@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+    <!-- Увеличить размер стака для консервов -->
+    <set xpath="/items/item[@name='foodCanChili']/property[@name='Stacknumber']/@value">500</set>
+    
+    <!-- Увеличить урон стального топора -->
+    <set xpath="/items/item[@name='meleeToolFireaxeSteel']/property[@name='DamageEntity']/@value">50</set>
+    
+    <!-- Пример добавления нового предмета (наследование) -->
+    <append xpath="/items">
+        <item name="customSuperAxe">
+            <property name="Extends" value="meleeToolFireaxeSteel"/>
+            <property name="CustomIcon" value="meleeToolFireaxeSteel"/>
+            <property name="DisplayType" value="melee"/>
+            <property name="DamageEntity" value="100"/>
+            <property name="DegradationMax" value="10000"/>
+        </item>
+    </append>
+</configs>
+

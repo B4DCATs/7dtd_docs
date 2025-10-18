@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+    <Name value="SimpleCSharpMod"/>
+    <DisplayName value="Simple C# Mod Example"/>
+    <Version value="1.0.0"/>
+    <Description value="A minimal example of a C# Harmony mod"/>
+    <Author value="YourName"/>
+    <Website value="https://github.com/yourname/simple-csharp-mod"/>
+    
+    <VersionCompatibility>
+        <GameVersion value="Alpha 21"/>
+    </VersionCompatibility>
+</xml>
+

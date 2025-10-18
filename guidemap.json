@@ -1,0 +1,193 @@
+{
+  "version": "1.0",
+  "updated": "2025-10-18",
+  "game_version": "Alpha 21 (v2.4 b6)",
+  "sources": [
+    {
+      "id": "fandom_modding",
+      "title": "7 Days to Die Wiki (Fandom) - Modding",
+      "url": "https://7daystodie.fandom.com/wiki/Modding",
+      "type": "documentation",
+      "categories": ["xml", "csharp", "general"],
+      "local_path": "docs/fandom_modding.html",
+      "auto_download": true,
+      "priority": "high"
+    },
+    {
+      "id": "fandom_modapi",
+      "title": "7 Days to Die Wiki (Fandom) - Mod API",
+      "url": "https://7daystodie.fandom.com/wiki/Mod_API",
+      "type": "documentation",
+      "categories": ["csharp", "api"],
+      "local_path": "docs/fandom_modapi.html",
+      "auto_download": true,
+      "priority": "high"
+    },
+    {
+      "id": "wiki_gg_modding",
+      "title": "7 Days to Die Wiki (wiki.gg) - Modding Resources",
+      "url": "https://7daystodie.wiki.gg/wiki/Modding_Resources",
+      "type": "documentation",
+      "categories": ["general", "links"],
+      "local_path": "docs/wiki_gg_modding_resources.html",
+      "auto_download": true,
+      "priority": "high"
+    },
+    {
+      "id": "wiki_gg_xml",
+      "title": "7 Days to Die Wiki (wiki.gg) - XML Configuration",
+      "url": "https://7daystodie.wiki.gg/wiki/XML_Configuration",
+      "type": "documentation",
+      "categories": ["xml"],
+      "local_path": "docs/wiki_gg_xml_config.html",
+      "auto_download": true,
+      "priority": "high"
+    },
+    {
+      "id": "modlauncher",
+      "title": "7D2D Mod Launcher",
+      "url": "https://7d2dmodlauncher.org/",
+      "type": "tool",
+      "categories": ["tools", "launcher"],
+      "local_path": "docs/modlauncher.html",
+      "auto_download": true,
+      "priority": "medium"
+    },
+    {
+      "id": "dmt",
+      "title": "DMT (Deatils Modding Tools)",
+      "url": "https://github.com/7D2D/Dmt-Modding",
+      "type": "tool",
+      "categories": ["tools", "csharp", "harmony"],
+      "local_path": "docs/dmt_docs.html",
+      "auto_download": true,
+      "priority": "high"
+    },
+    {
+      "id": "harmony",
+      "title": "Harmony Documentation",
+      "url": "https://harmony.pardeike.net/",
+      "type": "documentation",
+      "categories": ["csharp", "harmony", "patching"],
+      "local_path": "docs/harmony_docs.html",
+      "auto_download": true,
+      "priority": "high"
+    },
+    {
+      "id": "ilspy",
+      "title": "ILSpy",
+      "url": "https://github.com/icsharpcode/ILSpy",
+      "type": "tool",
+      "categories": ["tools", "csharp", "decompiler"],
+      "local_path": null,
+      "auto_download": false,
+      "priority": "medium"
+    },
+    {
+      "id": "dnspy",
+      "title": "dnSpy",
+      "url": "https://github.com/dnSpy/dnSpy",
+      "type": "tool",
+      "categories": ["tools", "csharp", "decompiler"],
+      "local_path": null,
+      "auto_download": false,
+      "priority": "medium"
+    },
+    {
+      "id": "github_7d2d",
+      "title": "GitHub - 7D2D Organization",
+      "url": "https://github.com/7D2D",
+      "type": "source_code",
+      "categories": ["examples", "csharp", "xml"],
+      "local_path": null,
+      "auto_download": false,
+      "priority": "medium"
+    },
+    {
+      "id": "github_ocb",
+      "title": "GitHub - OCB7D2D",
+      "url": "https://github.com/OCB7D2D",
+      "type": "source_code",
+      "categories": ["examples", "csharp"],
+      "local_path": null,
+      "auto_download": false,
+      "priority": "high"
+    },
+    {
+      "id": "steam_guides",
+      "title": "Steam Community - Modding Guides",
+      "url": "https://steamcommunity.com/app/251570/guides/",
+      "type": "tutorial",
+      "categories": ["howto", "xml", "csharp"],
+      "local_path": "docs/steam_guides_list.html",
+      "auto_download": true,
+      "priority": "medium"
+    },
+    {
+      "id": "steam_modlet_tutorial",
+      "title": "Steam Community - Modlet Tutorial",
+      "url": "https://community.7daystodie.com/topic/1349-modlet-tutorial/",
+      "type": "tutorial",
+      "categories": ["howto", "xml"],
+      "local_path": "docs/steam_modlet_tutorial.html",
+      "auto_download": true,
+      "priority": "high"
+    },
+    {
+      "id": "nexusmods",
+      "title": "NexusMods - 7 Days to Die",
+      "url": "https://www.nexusmods.com/7daystodie",
+      "type": "repository",
+      "categories": ["examples", "downloads"],
+      "local_path": null,
+      "auto_download": false,
+      "priority": "low"
+    },
+    {
+      "id": "reddit",
+      "title": "Reddit - r/7daystodie Modding",
+      "url": "https://www.reddit.com/r/7daystodie/search?q=modding",
+      "type": "forum",
+      "categories": ["community", "howto"],
+      "local_path": null,
+      "auto_download": false,
+      "priority": "low"
+    },
+    {
+      "id": "official_forum",
+      "title": "Official Forums - Modding Section",
+      "url": "https://community.7daystodie.com/forum/50-mods/",
+      "type": "forum",
+      "categories": ["community", "howto"],
+      "local_path": "docs/official_forum_modding.html",
+      "auto_download": false,
+      "priority": "medium",
+      "notes": "Requires manual download due to authentication"
+    }
+  ],
+  "local_files": {
+    "assembly_csharp": {
+      "path": null,
+      "description": "Main game assembly for decompilation",
+      "required": false,
+      "auto_detect": true
+    },
+    "game_configs": {
+      "path": null,
+      "description": "Original game XML configurations",
+      "required": false,
+      "auto_detect": true
+    }
+  },
+  "tags": {
+    "xml": "XML modding and configuration",
+    "csharp": "C# code modding",
+    "harmony": "Harmony patching framework",
+    "tools": "Development tools and utilities",
+    "examples": "Example mods and templates",
+    "howto": "Tutorials and guides",
+    "api": "API documentation",
+    "general": "General modding information"
+  }
+}
+

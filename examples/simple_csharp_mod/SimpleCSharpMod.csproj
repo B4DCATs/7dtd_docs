@@ -1,0 +1,90 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SimpleCSharpMod</AssemblyName>
+    <RootNamespace>SimpleCSharpMod</RootNamespace>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+
+  <!-- 
+    ВАЖНО: Измените пути ниже на ваши реальные пути к игре!
+    
+    Windows example:
+    <GamePath>C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die</GamePath>
+    
+    Linux example:
+    <GamePath>$(HOME)/.steam/steam/steamapps/common/7 Days to Die</GamePath>
+  -->
+  <ItemGroup>
+    <!-- Определение пути к игре -->
+    <GamePath Condition="'$(OS)' == 'Windows_NT'">C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die</GamePath>
+    <GamePath Condition="'$(OS)' != 'Windows_NT'">$(HOME)/.steam/steam/steamapps/common/7 Days to Die</GamePath>
+    <ManagedPath>$(GamePath)/7DaysToDie_Data/Managed</ManagedPath>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Референсы на DLL-файлы игры -->
+    
+    <!-- Основной код игры -->
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(ManagedPath)/Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    
+    <!-- Unity Engine -->
+    <Reference Include="UnityEngine">
+      <HintPath>$(ManagedPath)/UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(ManagedPath)/UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(ManagedPath)/UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    
+    <!-- Harmony patching library -->
+    <Reference Include="0Harmony">
+      <HintPath>$(ManagedPath)/0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Автоматическое копирование в папку модов после сборки -->
+  <Target Name="CopyToMods" AfterTargets="Build">
+    <PropertyGroup>
+      <ModPath>$(GamePath)/Mods/$(AssemblyName)</ModPath>
+      <HarmonyPath>$(ModPath)/Harmony</HarmonyPath>
+    </PropertyGroup>
+    
+    <ItemGroup>
+      <DllFiles Include="$(OutputPath)$(AssemblyName).dll" />
+      <ModInfoFile Include="ModInfo.xml" />
+    </ItemGroup>
+    
+    <!-- Создание директорий -->
+    <MakeDir Directories="$(HarmonyPath)" />
+    
+    <!-- Копирование файлов -->
+    <Copy SourceFiles="@(DllFiles)" 
+          DestinationFolder="$(HarmonyPath)" 
+          SkipUnchangedFiles="true" />
+    
+    <Copy SourceFiles="@(ModInfoFile)" 
+          DestinationFolder="$(ModPath)" 
+          SkipUnchangedFiles="true" />
+    
+    <!-- Сообщение об успешном копировании -->
+    <Message Text="===========================================" Importance="high" />
+    <Message Text="Mod built and copied successfully!" Importance="high" />
+    <Message Text="DLL: $(HarmonyPath)/$(AssemblyName).dll" Importance="high" />
+    <Message Text="ModInfo: $(ModPath)/ModInfo.xml" Importance="high" />
+    <Message Text="===========================================" Importance="high" />
+  </Target>
+</Project>
+
